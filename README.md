@@ -10,4 +10,7 @@
 - [Тихий полив — политика конфиденциальности](https://jekson0702.github.io/game-policies/quiet-watering/privacy.html)
 - [Quiet Watering — privacy policy](https://jekson0702.github.io/game-policies/quiet-watering/privacy-en.html)
 
+- [Подозрительный чемодан — политика конфиденциальности](https://jekson0702.github.io/game-policies/suspicious-suitcase/privacy.html)
+- [Suspicious Suitcase — privacy policy](https://jekson0702.github.io/game-policies/suspicious-suitcase/privacy-en.html)
+
 Исходные документы: `quiet-cleaning/privacy.md` `quiet-mowing/privacy.md` и `quiet-watering/privacy.md`. HTML-страницы лежат рядом с ними. Код игр здесь не размещается.
