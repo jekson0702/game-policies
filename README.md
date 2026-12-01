@@ -14,3 +14,6 @@
 - [Suspicious Suitcase — privacy policy](https://jekson0702.github.io/game-policies/suspicious-suitcase/privacy-en.html)
 
 Исходные документы: `quiet-cleaning/privacy.md` `quiet-mowing/privacy.md` и `quiet-watering/privacy.md`. HTML-страницы лежат рядом с ними. Код игр здесь не размещается.
+
+- [Дорога дождя — политика конфиденциальности](https://jekson0702.github.io/game-policies/path-of-rain/privacy.html)
+- [Path of Rain — privacy policy](https://jekson0702.github.io/game-policies/path-of-rain/privacy-en.html)
