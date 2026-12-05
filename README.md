@@ -17,3 +17,6 @@
 
 - [Дорога дождя — политика конфиденциальности](https://jekson0702.github.io/game-policies/path-of-rain/privacy.html)
 - [Path of Rain — privacy policy](https://jekson0702.github.io/game-policies/path-of-rain/privacy-en.html)
+
+- [Лисий след — политика конфиденциальности](https://jekson0702.github.io/game-policies/foxstep/privacy.html)
+- [Foxstep — privacy policy](https://jekson0702.github.io/game-policies/foxstep/privacy-en.html)
