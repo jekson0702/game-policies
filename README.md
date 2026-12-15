@@ -20,3 +20,6 @@
 
 - [Лисий след — политика конфиденциальности](https://jekson0702.github.io/game-policies/foxstep/privacy.html)
 - [Foxstep — privacy policy](https://jekson0702.github.io/game-policies/foxstep/privacy-en.html)
+
+- [Copy Rally — политика конфиденциальности](https://jekson0702.github.io/game-policies/copy-rally/privacy.html)
+- [Copy Rally — privacy policy](https://jekson0702.github.io/game-policies/copy-rally/privacy-en.html)
