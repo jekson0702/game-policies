@@ -18,11 +18,11 @@ Delete progress under Credits & privacy to remove play history and reward record
 
 ## Optional ads
 
-Some editions show no offers. Where available, you may choose an ad for four tokens after a stop. You already have your base reward. Before contacting the ad service the game asks separately for confirmation that you are an adult and permission to process data for that viewing. No birth date is needed. Permission covers a single request. You can decline, cancel loading and disable future offers in Settings. Withdrawal cannot undo earlier transfers. Closing without a confirmed view pays no bonus. No clicks, ratings or installs are required.
+Some editions show no offers. Where available, you may choose an ad for four tokens after a stop. You already have your base reward. Before contacting the ad service the game asks separately for confirmation that you are an adult and permission to process data for that viewing. No birth date is needed. Permission covers a single request. You can choose “No thanks” or cancel loading. The game will ask again before any future request. Withdrawal cannot undo earlier transfers. Closing without a confirmed view pays no bonus. No clicks, ratings or installs are required.
 
 For an authorized request, Yandex Mobile Ads and its components, including AppMetrica, may send Yandex and its service partners your IP address, approximate region inferred from IP, device, OS, network and app details, available identifiers, technical events, ad requests, impressions, interactions and outcomes. This supports ad delivery, measurement, diagnostics and fraud prevention. The game disables personalization, location tracking and additional ad analytics, enables age restrictions and does not request the Android advertising ID permission. Technical communication may continue after SDK initialization. Android lets you stop the app process.
 
-Children and anyone unable to confirm the conditions should play without ads. Do not authorize a request if you are under 18 or your country requires further permission. Parents can disable offers and contact the developer.
+Children and anyone unable to confirm the conditions should play without ads. Do not authorize a request if you are under 18 or your country requires further permission. Parents can contact the developer about their child’s data.
 
 ## Other games and links
 
