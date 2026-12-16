@@ -23,3 +23,6 @@
 
 - [Copy Rally — политика конфиденциальности](https://jekson0702.github.io/game-policies/copy-rally/privacy.html)
 - [Copy Rally — privacy policy](https://jekson0702.github.io/game-policies/copy-rally/privacy-en.html)
+
+- [Трамвай, шагай! — политика конфиденциальности](https://jekson0702.github.io/game-policies/tram-puzzle/privacy.html)
+- [Step, Tram, Step! — privacy policy](https://jekson0702.github.io/game-policies/tram-puzzle/privacy-en.html)
