@@ -26,7 +26,7 @@ Children and anyone unable to confirm the conditions should play without ads. Do
 
 ## Other games and links
 
-Only in editions that allow recommendations, if there is no ad inventory, the game may separately offer an ad for other games by the developer. If you agree, the list and icons load from https://jekson0702.github.io/ before you select a card. GitHub Pages receives your IP, time, file path and technical connection details. The game adds no advertising identifiers, progress, language or bonus details. Cards stay in memory during the viewing. You can close immediately. After six visible seconds you may collect four tokens without opening a link.
+Only in editions that allow recommendations, if there is no ad inventory, the game may separately offer an ad for other games by the developer. If you agree, the list and icons load from https://jekson0702.github.io/ before you select a card. GitHub Pages receives your IP, time, file path and technical connection details. The game adds no advertising identifiers, progress, language or bonus details. Cards stay in memory during the viewing. You can close immediately. After the cards have been visible for 10 seconds, you can tap “Collect +4 tokens” without opening a link. Closing with × or Back gives no bonus.
 
 Game, website and email links open only at your request. The browser or store receives the address and connection information and may use your account under its own rules. If you send an email, the developer and mail providers receive your address, message and attachments. Correspondence is kept to respond until the issue is resolved and required retention periods end. Please do not send passwords.
 
