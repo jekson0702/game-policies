@@ -26,3 +26,6 @@
 
 - [Трамвай, шагай! — политика конфиденциальности](https://jekson0702.github.io/game-policies/tram-puzzle/privacy.html)
 - [Step, Tram, Step! — privacy policy](https://jekson0702.github.io/game-policies/tram-puzzle/privacy-en.html)
+
+- [Swarm the Hero — политика конфиденциальности](https://jekson0702.github.io/game-policies/swarmthehero/privacy.html)
+- [Swarm the Hero — privacy policy](https://jekson0702.github.io/game-policies/swarmthehero/privacy-en.html)
