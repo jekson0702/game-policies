@@ -2,8 +2,6 @@
 ## Privacy policy
 Revised 21 December 2026. The developer is Yauheni Yakavets, Belarus. This policy covers the Android app com.yauheniyakavets.swarmthehero on RuStore and AppGallery outside mainland China. Both versions use the same game rules. Their ad placements and recommendation links differ.
 
-The Privacy button in Settings and on the consent screen opens this page in your browser in the language selected in the game. Loading the page requires an internet connection. Your browser sends GitHub Pages the page address, which indicates the language of the document. GitHub Pages may also receive your IP address, the request time and technical connection data. The game does not add your profile or progress to the link.
-
 ## Playing on your device
 You can play offline without an account or purchases. We do not run our own online gameplay analytics. The app stores a random profile number, language, preferences, scores, progression, army, collection, current battle commands and replay parameters on your device. It keeps two local copies with integrity checks to resume your game or recover from a failure. The app disables system backup. Transfer to another device is not guaranteed.
 
