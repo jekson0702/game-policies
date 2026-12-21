@@ -4,8 +4,8 @@
 
 - [Тихая уборка — политика конфиденциальности](https://jekson0702.github.io/game-policies/quiet-cleaning/privacy.html)
 - [Quiet Cleaning — privacy policy](https://jekson0702.github.io/game-policies/quiet-cleaning/privacy-en.html)
-- [Тихий покос — политика конфиденциальности](https://jekson0702.github.io/game-policies/quiet-mowing/privacy.html)
-- [Quiet Mowing — privacy policy](https://jekson0702.github.io/game-policies/quiet-mowing/privacy-en.html)
+- [Коси траву 3D — Газон мечты (Тихий покос) — политика конфиденциальности](https://jekson0702.github.io/game-policies/quiet-mowing/privacy.html)
+- [Mow the Grass 3D – Dream Lawns (Quiet Mowing) — privacy policy](https://jekson0702.github.io/game-policies/quiet-mowing/privacy-en.html)
 
 - [Тихий полив — политика конфиденциальности](https://jekson0702.github.io/game-policies/quiet-watering/privacy.html)
 - [Quiet Watering — privacy policy](https://jekson0702.github.io/game-policies/quiet-watering/privacy-en.html)

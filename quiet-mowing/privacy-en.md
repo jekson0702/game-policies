@@ -1,6 +1,6 @@
-# Privacy policy for Quiet Mowing
+# Privacy policy for Mow the Grass 3D – Dream Lawns
 
-Android game Quiet Mowing / «Тихий покос». Revision date: 16 November 2026.
+Android game Mow the Grass 3D – Dream Lawns / «Коси траву 3D — Газон мечты» (formerly Quiet Mowing / «Тихий покос»). Revised 21 December 2026.
 
 Russian version: [privacy.html](privacy.html).
 
