@@ -1,6 +1,6 @@
 # Privacy policy for Quiet Cleaning
 
-Android game Quiet Cleaning / «Тихая уборка». Revision date: 20 November 2026.
+Quiet Cleaning / «Тихая уборка» for Android on RuStore and AppGallery. Revised 29 December 2026.
 
 Public page: https://jekson0702.github.io/game-policies/quiet-cleaning/privacy-en.html
 
@@ -18,7 +18,23 @@ Progress, purchases made with in-game currency, achievements, language and sound
 
 ## 3. Advertising
 
-The game uses optional rewarded ads from the Yandex Mobile Ads SDK, including the AppMetrica components that SDK requires. The player chooses to watch an ad to receive a bonus or unlock a theme. The SDK may start and load ads in advance when the game opens. The main game can be played without an internet connection.
+You can play the main game offline. You decide whether to watch a video to earn a bonus, unlock a theme or finish cleaning a room. The game uses the Yandex Mobile Ads SDK and its supporting AppMetrica components to serve ads.
+
+### Differences between versions
+
+**1.2.1 (build 16) · RuStore and AppGallery.** The game requests a video when you choose a reward for watching an ad. When you clean 100% of a room yourself, the game may automatically start the advertising SDK and request a dismissible banner on the results screen. This can happen even if you have never watched a video. You can close the results screen immediately. The reward and the five-second countdown on the next room button are independent of whether the banner loads.
+
+**1.2.0 (build 15).** The game also requests videos only when you choose to watch one. When you finish cleaning a room yourself, only the AppGallery version may automatically request a banner on the results screen. The banner is disabled in this RuStore build.
+
+**Earlier versions.** In some builds, including 1.1.1 (build 13), the advertising SDK could start and preload videos when you opened the game, before you chose a reward.
+
+### Recommendations for other games
+
+In versions 1.2.0 and 1.2.1 on both stores, if the ad network has no video available, the game may load a list of the developer’s other games and their icons from jekson0702.github.io on GitHub Pages. The hosting service receives standard request data, including your IP address. The game caches the list on your device and checks for updates the next time it displays the list after at least an hour. If the request fails, the game may use the cached copy.
+
+You can close the list immediately. After viewing it for 10 seconds, you can claim the reward. A store page in RuStore or AppGallery opens only if you tap a card. You can claim the reward without visiting the store or installing another game.
+
+### Data processing
 
 To serve ads, the SDK may process technical details about the device and the app, the Android version, network details including the IP address, service identifiers used by the SDK, and events for ad loading, display, and interaction. The developer does not send the player’s balance or cleaned floor areas to the advertising SDK.
 
@@ -26,7 +42,7 @@ Age-restricted data collection is enabled for every player, location tracking is
 
 Yandex describes its processing and retention in the [Yandex privacy policy](https://yandex.com/legal/confidential/). Created using the Yandex Mobile Ads SDK.
 
-Advertising components: Yandex Mobile Ads SDK loads, displays, and records optional rewarded ads; AppMetrica provides the service components required by that advertising SDK. Yandex receives technical advertising data. The developer has not added separate gameplay analytics. The advertising SDK transmits data over HTTPS/TLS. Local game data stays on the device; the provider processes and retains technical data under its own policy, including in countries other than the player’s country.
+Yandex receives technical data to load, display and measure ads. The developer has not added separate gameplay analytics. The advertising SDK transmits data over HTTPS/TLS. Yandex may process and retain this data outside your country in accordance with its privacy policy.
 
 The game does not offer personalized advertising, does not grant consent for it, and does not create its own player profiles for automated decisions. Declining to watch an ad does not prevent normal play. The game has no separate switch to stop technical communication by an already initialized SDK; to stop that communication, you can force-stop the app in Android settings, uninstall it, or restrict its network access using device controls. The developer does not sell players’ personal data.
 
@@ -36,7 +52,7 @@ The game is intended for a general audience, including children, and is not posi
 
 ## 5. Storage and deletion
 
-Local data remains until progress is reset, the app’s data is cleared, or the app is uninstalled. Resetting inside the game keeps language and sound settings; clearing the app’s data in Android deletes those settings as well. The ad provider deletes its data under its own rules — uninstalling the game does not delete that data automatically.
+Resetting progress lets you start over. Settings, a cached copy of the game catalog and a backup of your previous save may remain on your device. To delete all local data, clear the app’s data in Android settings or uninstall the game. Yandex deletes data under its own rules. Uninstalling the game does not automatically delete that data.
 
 If you write to support, the developer receives the sender’s address, the message, and any attachments. They are used to reply and are kept while needed to handle the request and its follow-up, then deleted unless the law requires longer storage. You can ask for the correspondence to be deleted, or ask for information about the processing, at the email address above. Mail is handled through Gmail, which is also covered by the [Google privacy policy](https://policies.google.com/privacy?hl=en).
 
