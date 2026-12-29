@@ -22,7 +22,7 @@ You can play offline. The Google Play version uses the Yandex Mobile Ads SDK 8.8
 
 **Results banner.** When you clean 100% of a room yourself, the game may automatically request a dismissible banner. This can happen even if you have never chosen to watch a video. You can close the results screen immediately. Your reward for cleaning the room is independent of whether an ad appears.
 
-Yandex may receive technical information about the device, app, Android version and network, including your IP address, SDK identifiers and events related to ad loading, display and interactions. Yandex uses this information to serve and measure ads. The game does not send Yandex your balance, game saves or a map of cleaned areas. The developer does not use separate gameplay analytics or sell personal data.
+Yandex may receive technical information about the device, app, Android version and network, including your IP address, SDK identifiers and events related to ad loading, display and interactions. AppMetrica may infer your country from your IP address even when device location sharing is off. Yandex uses this information to serve and measure ads. The game does not send Yandex your balance, game saves or a map of cleaned areas. The developer does not use separate gameplay analytics or sell personal data.
 
 The SDK’s age-restricted data collection setting applies to all players. The developer has turned off location tracking and ad personalization. The game does not request Android location permissions or the `AD_ID` advertising ID permission. Technical communication with Yandex can still occur. The game has no separate switch for this communication. You can play offline or restrict the app’s network access in your device settings.
 
